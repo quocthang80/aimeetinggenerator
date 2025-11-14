@@ -1,0 +1,5 @@
+{
+  "name": "AI Meeting Minutes Generator",
+  "description": "An AI-powered application that automatically generates meeting minutes from uploaded report or plan documents (.docx).",
+  "requestFramePermissions": []
+}
